@@ -9,12 +9,12 @@ This is a fully functional UNO card game built with Java Swing. Players can enjo
 ## ✨ Features
 
 - **Complete UNO gameplay** with all standard rules
-- **Graphical User Interface** using Java Swing
+- **Console-based** gameplay simulation
 - **Special Cards**: Skip, Reverse, Draw Two, Wild, and Wild Draw Four
 - **AI Opponents** for single-player mode
 - **Color Selection** for Wild cards
 - **Win Detection** and game state management
-- **Card Animation** and visual feedback
+- **Turn-based** game logic and win detection
 
 ## 🚀 Getting Started
 
@@ -38,7 +38,7 @@ javac -d bin src/**/*.java
 
 3. Run the game:
 ```bash
-java -cp bin Main
+java -cp bin UNO
 ```
 
 Or open the project in NetBeans and click Run.

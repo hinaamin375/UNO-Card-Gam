@@ -9,15 +9,13 @@ import java.util.ArrayList;
 import java.util.InputMismatchException;
 import java.util.Scanner;
 
-/**
- *
- * @author 
- */
+
+//Main controller class for the UNO card game.Handles player turns, card distribution, and win conditions.
 public class UNO {
-     ArrayList <Player> players;//total number of player
+     ArrayList <Player> players;           //total number of player
  
-    private Card current;//current card
-    private Deck deck;//deck
+    private Card current;                  //current card
+    private Deck deck;                     //deck
     
     //constructor
     public UNO (){
@@ -29,7 +27,9 @@ public class UNO {
     }
     
   
-    //for signing up the player
+//for signing up the player
+//Initializes the game by creating and registering players. Currently supports two simulated players.
+
     public  void initialize(){
 		
 		//adding players to the list
@@ -39,16 +39,20 @@ public class UNO {
 		}
 		
 	}
-            /**
-         * distribute the cards equally
-         */
+            
+//Distributes an equal number of cards (7) to each player at the start of the game.
+ 
         public void distributeCards(){
               
             for(int i=0;i<this.players.size();i++){
                 draw( 7,this.players.get(i));
         }
     }
-        // For drawing cards
+// For drawing cards
+ //Draws a specified number of cards and adds them to the given player's hand.
+ //@param cards  number of cards to draw
+ //@param player the player receiving the cards
+
     public  void draw(int cards, Player player)
     {
         for (int i = 0; i < cards; i++)
@@ -66,9 +70,8 @@ public class UNO {
         
        
     }
-       /**
-     * show the total number of cards of each player
-     */
+       
+    //show the total number of cards of each player
      public  void showNumCard()
     {
        
@@ -80,9 +83,8 @@ public class UNO {
            
      System.out.println( );
     }
-            /**
-         * show the top card and the player cards
-         */
+            
+    //show the top card and the player cards
     public  void showCard()
     {
        //tells the player turn
@@ -102,6 +104,7 @@ public class UNO {
         
     }
 //method for two simulated players to play uno
+//Core game loop that manages turns, card placement rules, special card effects, and determines the winner.
     public void play(){
          
      
