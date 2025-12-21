@@ -51,10 +51,10 @@ public class Card
          * Ex. [Red 5]
          */
         face = "[";
-        if (color != "none")
-        {
-            face += this.color + " ";
-        }
+        if (!"none".equals(color))
+    {
+    face += this.color + " ";
+    }
 
         switch(this.value)
         {
@@ -76,14 +76,21 @@ public class Card
     }
  // Determines if you can place this card on top of a given card
     // The color needs to be specified because if a wild card was chosen in the previous round, the color would have changed, but the card staying the same
-    public boolean canPlace(Card o, String c)
-    {
-        if (this.color == c)
-            return true;
-        else if (this.value == o.value)
-            return true;
-        else if (this.color == "none") // Wild cards
-            return true;
-        return false;
-    }
+  public boolean canPlace(Card o, String c)
+{
+    if (c != null && c.equals(this.color))
+        return true;
+    else if (this.value == o.value)
+        return true;
+    else if ("none".equals(this.color)) // Wild cards
+        return true;
+    return false;
+}
+public boolean isActionCard() {
+    return value >= 10;
+}
+@Override
+public String toString() {
+    return getFace();
+}
 }
