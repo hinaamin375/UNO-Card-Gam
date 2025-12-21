@@ -93,3 +93,10 @@ This project is open source and available under the [MIT License](LICENSE).
 
 Contributions, issues, and feature requests are welcome!
 
+
+
+### Recent Improvements
+- Fixed string comparison issues in `Card` logic for reliable gameplay
+- Added helper methods (`isActionCard`, `toString`) to improve card behavior and debugging
+
+
